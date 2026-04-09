@@ -1,0 +1,23 @@
+__pycache__/
+*.py[cod]
+*.pyd
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Virtualenv
+.venv/
+venv/
+ENV/
+
+# IDE
+.idea/
+.vscode/
+
+# Outputs (生成结果不建议提交)
+outputs/
+
+# OS
+Thumbs.db
+Desktop.ini
+
